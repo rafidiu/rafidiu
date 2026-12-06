@@ -1,16 +1,17 @@
-## Hi there 👋
+# Rifat Rafi
 
-<!--
-**rafidiu/rafidiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Content Writer & Editor | SaaS, WooCommerce & SEO | Building smarter workflows with AI and automation.
 
-Here are some ideas to get you started:
+I'm a Content Writer & Editor at ESEO, based in Cumilla, Bangladesh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- SEO content writing and editing
+- SaaS and WooCommerce content
+- Building smarter workflows with AI and automation
+
+## Contact
+
+- Email: rafidiu1437@gmail.com
+- Company: ESEO
+- Location: Cumilla, Bangladesh
