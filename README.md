@@ -2,7 +2,7 @@
 
 Content Writer & Editor | SaaS, WooCommerce & SEO | Building smarter workflows with AI and automation.
 
-I'm a Content Writer & Editor at ESEO, based in Cumilla, Bangladesh.
+I'm a Content Writer & Editor at ESEO, based in the Netherlands. 
 
 ## What I do
 
@@ -13,5 +13,4 @@ I'm a Content Writer & Editor at ESEO, based in Cumilla, Bangladesh.
 ## Contact
 
 - Email: rafidiu1437@gmail.com
-- Company: ESEO
 - Location: Cumilla, Bangladesh
